@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Central Seattle](https://www.centralseattledispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Capitol Hill road closures this week](https://www.centralseattledispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Capitol Hill this weekend](https://www.centralseattledispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Capitol Hill](https://www.centralseattledispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Central Seattle news](https://www.centralseattledispatch.com/news/): every story, newest first
 - [Reader asked](https://www.centralseattledispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.centralseattledispatch.com/standards/): publisher, sources, sponsors, corrections
